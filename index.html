@@ -1,0 +1,366 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" href="data:,">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Best Path | Career Intelligence Platform</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <aside class="sidebar">
+    <h2 class="logo">Best <span>Path.</span></h2>
+
+    <nav>
+      <a class="active" href="#dashboard">Dashboard</a>
+      <a href="#profile">My Profile</a>
+      <a href="#skills">Skill DNA</a>
+      <a href="#careers">Career Explorer</a>
+      <a href="#gap">Skill Gap Detector</a>
+      <a href="#simulator">Career Simulator</a>
+      <a href="#challenge">7-Day Challenge</a>
+      <a href="#passport">Skill Passport</a>
+      <a href="#mentor">AI Career Mentor</a>
+    </nav>
+
+    <p class="sidebar-note">Discover your strengths.<br>Build your future.</p>
+  </aside>
+
+  <main class="main-content" id="dashboard">
+
+    <header class="topbar">
+      <div>
+        <p class="eyebrow">YOUR PERSONAL CAREER COMPANION</p>
+        <h1 id="welcomeTitle">Find your best path.</h1>
+        <p class="subtitle">Understand your skills. Explore your possibilities.</p>
+      </div>
+      <div class="profile-icon">BP</div>
+    </header>
+
+    <section class="welcome">
+      <div>
+        <p class="eyebrow">WELCOME TO BEST PATH</p>
+        <h2>Your future starts with one step.</h2>
+        <p>Discover your strengths, explore careers and build skills for your future.</p>
+        <a href="#profile" class="primary-btn">Create My Profile →</a>
+      </div>
+      <div class="welcome-symbol">✦</div>
+    </section>
+
+    <section class="section">
+      <h2>Your Career Journey</h2>
+      <p class="section-subtitle">Everything you need to move forward.</p>
+
+      <div class="cards">
+        <article class="feature-card">
+          <div class="card-icon">◈</div>
+          <h3>Skill DNA</h3>
+          <p>Discover your strengths, interests and skills.</p>
+          <a href="#skills">Explore →</a>
+        </article>
+
+        <article class="feature-card">
+          <div class="card-icon">⌕</div>
+          <h3>Career Explorer</h3>
+          <p>Find career options that match your profile.</p>
+          <a href="#careers">Explore →</a>
+        </article>
+
+        <article class="feature-card">
+          <div class="card-icon">↗</div>
+          <h3>Career Simulator</h3>
+          <p>Explore how learning new skills can improve your career match.</p>
+          <a href="#simulator">Explore →</a>
+        </article>
+
+        <article class="feature-card">
+          <div class="card-icon">◎</div>
+          <h3>Skill Gap Detector</h3>
+          <p>Identify skills you need for your target career.</p>
+          <a href="#gap">Explore →</a>
+        </article>
+
+        <article class="feature-card">
+          <div class="card-icon">◷</div>
+          <h3>7-Day Challenge</h3>
+          <p>Follow daily tasks to improve your skills.</p>
+          <a href="#challenge">Explore →</a>
+        </article>
+
+        <article class="feature-card">
+          <div class="card-icon">✧</div>
+          <h3>Skill Passport</h3>
+          <p>Showcase your projects and achievements.</p>
+          <a href="#passport">Explore →</a>
+        </article>
+      </div>
+    </section>
+
+    <!-- STUDENT PROFILE -->
+    <section class="content-section" id="profile">
+      <h2>My Student Profile</h2>
+      <p class="section-subtitle">Tell us a little about yourself.</p>
+
+      <form id="profileForm" class="form-card">
+        <div class="form-grid">
+          <div>
+            <label for="studentName">Your name</label>
+            <input id="studentName" type="text" placeholder="Enter your name" required>
+          </div>
+
+          <div>
+            <label for="education">Current education</label>
+            <select id="education" required>
+              <option value="">Select education</option>
+              <option>School</option>
+              <option>Diploma</option>
+              <option>Undergraduate</option>
+              <option>Postgraduate</option>
+              <option>Other</option>
+            </select>
+          </div>
+
+          <div>
+            <label for="field">Field of study</label>
+            <input id="field" type="text" placeholder="e.g. Computer Science">
+          </div>
+
+          <div>
+            <label for="interest">Area of interest</label>
+            <select id="interest" required>
+              <option value="">Choose an interest</option>
+              <option>Building technology</option>
+              <option>Creative work</option>
+              <option>Solving complex problems</option>
+              <option>Helping and leading people</option>
+              <option>Not sure yet</option>
+            </select>
+          </div>
+        </div>
+
+        <button class="primary-btn" type="submit">Save My Profile</button>
+        <p id="profileMessage" class="success-message" aria-live="polite"></p>
+      </form>
+    </section>
+
+    <!-- SKILL DNA -->
+    <section class="content-section" id="skills">
+      <h2>Discover Your Skill DNA</h2>
+      <p class="section-subtitle">Select the skills that describe you. Choose at least two.</p>
+
+      <form id="skillDNAForm" class="form-card">
+        <h3 class="subheading">1. What are your strengths?</h3>
+
+        <div class="skill-options">
+          <label class="skill-option"><input type="checkbox" name="skills" value="Coding" data-category="Technical"> Coding</label>
+          <label class="skill-option"><input type="checkbox" name="skills" value="Technology" data-category="Technical"> Technology</label>
+          <label class="skill-option"><input type="checkbox" name="skills" value="Designing" data-category="Creative"> Designing</label>
+          <label class="skill-option"><input type="checkbox" name="skills" value="Writing" data-category="Creative"> Writing</label>
+          <label class="skill-option"><input type="checkbox" name="skills" value="Problem Solving" data-category="Analytical"> Problem Solving</label>
+          <label class="skill-option"><input type="checkbox" name="skills" value="Research" data-category="Analytical"> Research</label>
+          <label class="skill-option"><input type="checkbox" name="skills" value="Communication" data-category="Communication"> Communication</label>
+          <label class="skill-option"><input type="checkbox" name="skills" value="Leadership" data-category="Communication"> Leadership</label>
+        </div>
+
+        <h3 class="subheading">2. What do you enjoy most?</h3>
+        <select id="skillInterest" required>
+          <option value="">Select your interest</option>
+          <option>Building technology</option>
+          <option>Creative work</option>
+          <option>Solving complex problems</option>
+          <option>Helping and leading people</option>
+        </select>
+
+        <h3 class="subheading">3. How confident are you?</h3>
+        <select id="skillConfidence" required>
+          <option value="">Select confidence level</option>
+          <option>Beginner</option>
+          <option>Intermediate</option>
+          <option>Advanced</option>
+        </select>
+
+        <button class="primary-btn section-button" type="submit">Generate My Skill DNA →</button>
+      </form>
+
+      <div id="skillResult" class="result-card" hidden>
+        <h3>Your Skill DNA Result</h3>
+        <p id="skillSummary"></p>
+        <div id="skillScores"></div>
+        <p id="skillSuggestion"></p>
+      </div>
+    </section>
+
+    <!-- CAREER EXPLORER -->
+    <section class="content-section" id="careers">
+      <h2>Career Explorer</h2>
+      <p class="section-subtitle">Discover career options that match your strengths.</p>
+
+      <div class="form-card">
+        <button id="findCareers" class="primary-btn" type="button">Find My Career Matches →</button>
+        <div id="careerResults" class="career-grid" aria-live="polite"></div>
+      </div>
+    </section>
+
+    <!-- SKILL GAP DETECTOR -->
+    <section class="content-section" id="gap">
+      <h2>Skill Gap Detector</h2>
+      <p class="section-subtitle">Discover what you need to learn for your dream career.</p>
+
+      <div class="form-card">
+        <label for="targetCareer">Choose your target career</label>
+        <select id="targetCareer">
+          <option value="">Select a career</option>
+          <option>Software Developer</option>
+          <option>UI/UX Designer</option>
+          <option>Data Analyst</option>
+          <option>Digital Marketing Specialist</option>
+          <option>Business Analyst</option>
+          <option>Project Manager</option>
+        </select>
+
+        <button id="analyzeGap" class="primary-btn section-button" type="button">Analyze My Skill Gap →</button>
+        <div id="gapResults" class="result-card" hidden></div>
+      </div>
+    </section>
+
+    <!-- CAREER SIMULATOR -->
+    <section class="content-section" id="simulator">
+      <h2>What-If Career Simulator</h2>
+      <p class="section-subtitle">See how developing new skills can change your career match.</p>
+
+      <div class="form-card">
+        <label for="simCareer">Choose a career</label>
+        <select id="simCareer">
+          <option value="">Select a career</option>
+          <option>Software Developer</option>
+          <option>UI/UX Designer</option>
+          <option>Data Analyst</option>
+          <option>Digital Marketing Specialist</option>
+          <option>Business Analyst</option>
+          <option>Project Manager</option>
+        </select>
+
+        <label for="simSkill">Imagine learning this skill</label>
+        <select id="simSkill">
+          <option value="">Choose a skill</option>
+          <option>Coding</option>
+          <option>Technology</option>
+          <option>Designing</option>
+          <option>Writing</option>
+          <option>Problem Solving</option>
+          <option>Research</option>
+          <option>Communication</option>
+          <option>Leadership</option>
+        </select>
+
+        <button id="runSimulation" class="primary-btn section-button" type="button">Run My Simulation →</button>
+        <div id="simulationResults" class="result-card" hidden aria-live="polite"></div>
+      </div>
+    </section>
+
+    <!-- 7 DAY CHALLENGE -->
+    <section class="content-section" id="challenge">
+      <h2>7-Day Skill Challenge</h2>
+      <p class="section-subtitle">Small steps every day. Big improvements over time.</p>
+
+      <div class="form-card">
+        <div class="challenge-progress">
+          <h3>Your Progress</h3>
+          <p id="challengeCount">0 of 7 days completed</p>
+          <div class="challenge-track">
+            <div id="challengeBar" class="challenge-fill"></div>
+          </div>
+        </div>
+
+        <div id="challengeTasks" class="challenge-tasks"></div>
+        <p id="challengeMessage" class="success-message"></p>
+      </div>
+    </section>
+
+    <!-- SKILL PASSPORT -->
+    <section class="content-section" id="passport">
+      <h2>My Skill Passport</h2>
+      <p class="section-subtitle">Showcase your projects, certificates and achievements.</p>
+
+      <div class="form-card">
+        <h3 class="subheading">Add Your Achievement</h3>
+
+        <form id="passportForm">
+          <label for="projectName">Project / Achievement Name</label>
+          <input id="projectName" type="text" placeholder="e.g. Smart Waste Management System" required>
+
+          <label for="projectType">Category</label>
+          <select id="projectType" required>
+            <option value="">Select category</option>
+            <option>Project</option>
+            <option>Certificate</option>
+            <option>Achievement</option>
+            <option>Internship</option>
+          </select>
+
+          <label for="projectSkills">Skills Used</label>
+          <input id="projectSkills" type="text" placeholder="e.g. HTML, CSS, JavaScript" required>
+
+          <label for="projectDescription">Description</label>
+          <textarea id="projectDescription" rows="3" placeholder="Describe your work..." required></textarea>
+
+          <label for="projectLink">Project / Certificate Link (optional)</label>
+          <input id="projectLink" type="url" placeholder="https://example.com">
+
+          <button type="submit" class="primary-btn section-button">+ Add to My Passport</button>
+        </form>
+      </div>
+
+      <div class="form-card passport-list">
+        <h3 class="subheading">My Achievements</h3>
+        <div id="passportEntries"></div>
+      </div>
+    </section>
+
+    <!-- AI CAREER MENTOR -->
+    <section class="content-section" id="mentor">
+      <h2>AI Career Mentor</h2>
+      <p class="section-subtitle">Your personal companion for career guidance and growth.</p>
+
+      <div class="mentor-chat">
+        <div class="mentor-header">
+          <div class="mentor-avatar">✦</div>
+          <div>
+            <h3>Best Path Mentor</h3>
+            <p>Career guidance assistant</p>
+          </div>
+          <span class="mentor-status">Ready</span>
+        </div>
+
+        <div id="chatMessages" class="chat-messages" aria-live="polite">
+          <div class="chat-bubble bot-message">
+            Hello! Welcome to Best Path. 👋
+            I can help you explore careers, develop skills and plan your future.
+
+            What would you like to know?
+          </div>
+        </div>
+
+        <div class="chat-input-area">
+          <input id="mentorInput" type="text" placeholder="Ask me about your career...">
+          <button id="sendMentor" type="button">Send ➤</button>
+        </div>
+
+        <div class="suggested-questions">
+          <p>Try asking:</p>
+          <button type="button" class="suggestion">How do I become a developer?</button>
+          <button type="button" class="suggestion">What skills should I learn?</button>
+          <button type="button" class="suggestion">Suggest beginner projects</button>
+        </div>
+      </div>
+    </section>
+
+    <footer>© 2026 Best Path | Discover. Develop. Succeed.</footer>
+
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
